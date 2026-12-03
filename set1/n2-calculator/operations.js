@@ -1,4 +1,8 @@
-// operations.js - Custom module for math operations
+
+// Full Name: Liezelle Mangunay
+// Section: IV-BSIT C
+// Activity Code: N2
+// Date: November 25, 2026
 
 function add(numbers) {
   return numbers.reduce((total, num) => total + num, 0);
