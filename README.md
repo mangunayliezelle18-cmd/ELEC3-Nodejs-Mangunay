@@ -28,3 +28,27 @@
 ### N3: File Manager with `fs` and `path`
 ![N3 Create, Read, Update](set1/n3-file-manager/screenshots/n3_create_read_update.png)
 ![N3 Delete and List](set1/n3-file-manager/screenshots/n3_delete_list.png)
+
+## Set 2 Activities
+
+| Activity | Description | Folder Link | How to Run |
+| :--- | :--- | :--- | :--- |
+| **N4: Basic HTTP Server** | Creates a Node.js HTTP server on port 8000 handling `/`, `/about`, `/contact`, and `404` responses. | [`set2/n4-server`](set2/n4-server/) | `cd set2/n4-server && node index.js` |
+| **N5: REST-style API** | Implements a CRUD REST API (`GET`, `POST`, `PUT`, `DELETE`) returning JSON responses with proper status codes. | [`set2/n5-api`](set2/n5-api/) | `cd set2/n5-api && node index.js` |
+| **N6: Middleware and API Testing** | Extends the REST API with custom logger and `Content-Type: application/json` middlewares tested via API client. | [`set2/n6-middleware`](set2/n6-middleware/) | `cd set2/n6-middleware && node index.js` |
+
+---
+
+## Set 2 Sample Outputs
+
+### N4: Basic HTTP Server
+![N4 Home and Routes](set2/n4-server/screenshots/n4_home.png)
+![N4 404 Response](set2/n4-server/screenshots/n4_404.png)
+
+### N5: REST-style API
+![N5 GET Endpoints](set2/n5-api/screenshots/n5_get.png)
+![N5 POST, PUT, DELETE](set2/n5-api/screenshots/n5_crud.png)
+
+### N6: Middleware and API Testing
+![N6 GET Students](set2/n6-middleware/screenshots/Screenshot%202026-11-25%20225236.png)
+![N6 Logger and CRUD](set2/n6-middleware/screenshots/n6_logger_crud.png)
