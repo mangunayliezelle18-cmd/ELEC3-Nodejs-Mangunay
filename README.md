@@ -42,13 +42,19 @@
 ## Set 2 Sample Outputs
 
 ### N4: Basic HTTP Server
-![N4 Home and Routes](set2/n4-server/screenshots/n4_home.png)
-![N4 404 Response](set2/n4-server/screenshots/n4_404.png)
+![N4 Home](set2/n4-server/screenshots/n4_home.png)
+![N4 About](set2/n4-server/screenshots/n4_about.png)
+![N4 Contact](set2/n4-server/screenshots/n4_contact.png)
+![N4 404](set2/n4-server/screenshots/n4_404.png)
 
 ### N5: REST-style API
-![N5 GET Endpoints](set2/n5-api/screenshots/n5_get.png)
-![N5 POST, PUT, DELETE](set2/n5-api/screenshots/n5_crud.png)
+![N5 GET](set2/n5-api/screenshots/n5_get.png)
+![N5 GET 2](set2/n5-api/screenshots/n5_get.2.png)
+![N5 POST, PUT, DELETE](set2/n5-api/screenshots/n5_post_put_delete.png)
 
 ### N6: Middleware and API Testing
-![N6 GET Students](set2/n6-middleware/screenshots/Screenshot%202026-11-25%20225236.png)
-![N6 Logger and CRUD](set2/n6-middleware/screenshots/n6_logger_crud.png)
+![N6 GET ALL](set2/n6-middleware/screenshots/GET%20ALL.png)
+![N6 GET ID](set2/n6-middleware/screenshots/GET%20ID.png)
+![N6 POST](set2/n6-middleware/screenshots/POST.png)
+![N6 PUT](set2/n6-middleware/screenshots/PUT.png)
+![N6 DELETE](set2/n6-middleware/screenshots/DELETE.png)
