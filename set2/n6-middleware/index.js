@@ -13,7 +13,8 @@ const PORT = 8000;
 let students = [
   { id: 1, name: 'Liezelle Mangunay', course: 'BSIT', year: 4 },
   { id: 2, name: 'Sofia Reyes', course: 'BSIT', year: 4 },
-  { id: 3, name: 'Patrick Guiang', course: 'BSIT', year: 4 }
+  { id: 3, name: 'Patrick Guiang', course: 'BSIT', year: 4 },
+  { id: 3, name: "Hannah Rivera", course: 'BSIT', year: 4 }
 ];
 
 // Middleware 1: Custom logger middleware (logs HTTP method, URL, and date/time)
