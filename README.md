@@ -28,3 +28,23 @@
 ### N3: File Manager with `fs` and `path`
 ![N3 Create, Read, Update](set1/n3-file-manager/screenshots/n3_create_read_update.png)
 ![N3 Delete and List](set1/n3-file-manager/screenshots/n3_delete_list.png)
+
+## Set 2 Sample Outputs
+
+### N4: Basic HTTP Server
+![N4 Home](set2/n4-server/screenshots/n4_home.png)
+![N4 About](set2/n4-server/screenshots/n4_about.png)
+![N4 Contact](set2/n4-server/screenshots/n4_contact.png)
+![N4 404](set2/n4-server/screenshots/n4_404.png)
+
+### N5: REST-style API
+![N5 GET](set2/n5-api/screenshots/n5_get.png)
+![N5 GET 2](set2/n5-api/screenshots/n5_get.2.png)
+![N5 POST, PUT, DELETE](set2/n5-api/screenshots/n5_post_put_delete.png)
+
+### N6: Middleware and API Testing
+![N6 GET ALL](set2/n6-middleware/screenshots/GET%20ALL.png)
+![N6 GET ID](set2/n6-middleware/screenshots/GET%20ID.png)
+![N6 POST](set2/n6-middleware/screenshots/POST.png)
+![N6 PUT](set2/n6-middleware/screenshots/PUT.png)
+![N6 DELETE](set2/n6-middleware/screenshots/DELETE.png)
