@@ -29,6 +29,16 @@
 ![N3 Create, Read, Update](set1/n3-file-manager/screenshots/n3_create_read_update.png)
 ![N3 Delete and List](set1/n3-file-manager/screenshots/n3_delete_list.png)
 
+## Set 2 Activities
+
+| Activity | Description | Folder Link | How to Run |
+| :--- | :--- | :--- | :--- |
+| **N4: Basic HTTP Server** | Creates a Node.js HTTP server on port 8000 handling `/`, `/about`, `/contact`, and `404` responses. | [`set2/n4-server`](set2/n4-server/) | `cd set2/n4-server && node index.js` |
+| **N5: REST-style API** | Implements a CRUD REST API (`GET`, `POST`, `PUT`, `DELETE`) returning JSON responses with proper status codes. | [`set2/n5-api`](set2/n5-api/) | `cd set2/n5-api && node index.js` |
+| **N6: Middleware and API Testing** | Extends the REST API with custom logger and `Content-Type: application/json` middlewares tested via API client. | [`set2/n6-middleware`](set2/n6-middleware/) | `cd set2/n6-middleware && node index.js` |
+
+---
+
 ## Set 2 Sample Outputs
 
 ### N4: Basic HTTP Server
